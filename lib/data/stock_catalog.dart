@@ -40,13 +40,13 @@ const List<StockConfig> stockCatalog = [
   StockConfig(ticker: 'OZON', name: 'OZON', targetWeight: 5),
 
   StockConfig(ticker: 'PLZL', name: 'Полюс', targetWeight: 5),
+  StockConfig(ticker: 'ROSN', name: 'Роснефть', targetWeight: 5),
   StockConfig(ticker: 'LSNGP', name: 'Ленэнерго', lotSize: 10, targetWeight: 5),
 
   StockConfig(ticker: 'SBERP', name: 'Сбербанк', targetWeight: 5),
   StockConfig(ticker: 'CHMF', name: 'Северсталь', targetWeight: 5),
   StockConfig(ticker: 'T', name: 'Т-Технологии', targetWeight: 5),
   StockConfig(ticker: 'TATNP', name: 'Татнефть', targetWeight: 5),
-  StockConfig(ticker: 'TRNFP', name: 'Транснефть', targetWeight: 5),
 
   StockConfig(ticker: 'PHOR', name: 'Фосагро', targetWeight: 5),
   StockConfig(ticker: 'HEAD', name: 'Хэдхантер', targetWeight: 5),

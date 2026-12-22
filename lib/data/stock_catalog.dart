@@ -16,23 +16,22 @@ class StockConfig {
 }
 
 const List<StockConfig> stockCatalog = [
-  StockConfig(ticker: 'X5', name: 'Икс 5', targetWeight: 12.5),
-  StockConfig(ticker: 'LKOH', name: 'Лукойл', targetWeight: 12.5),
+  StockConfig(ticker: 'X5', name: 'Икс 5', targetWeight: 9),
+  StockConfig(ticker: 'LKOH', name: 'Лукойл', targetWeight: 11),
 
-  StockConfig(
-    ticker: 'MOEX',
-    name: 'Мосбиржа',
-    lotSize: 10,
-    targetWeight: 12.5,
-  ),
+  StockConfig(ticker: 'MDMG', name: 'Мать и дитя', targetWeight: 6),
+  StockConfig(ticker: 'MOEX', name: 'Мосбиржа', lotSize: 10, targetWeight: 5),
 
-  StockConfig(ticker: 'NVTK', name: 'Новатэк', targetWeight: 12.5),
+  StockConfig(ticker: 'NVTK', name: 'Новатэк', targetWeight: 7),
+  StockConfig(ticker: 'OZON', name: 'OZON', targetWeight: 8),
 
-  StockConfig(ticker: 'PLZL', name: 'Полюс', targetWeight: 12.5),
+  StockConfig(ticker: 'PLZL', name: 'Полюс', targetWeight: 8),
 
-  StockConfig(ticker: 'SBERP', name: 'Сбербанк', targetWeight: 12.5),
+  StockConfig(ticker: 'SBERP', name: 'Сбербанк', targetWeight: 12),
+  StockConfig(ticker: 'T', name: 'Т-Технологии', targetWeight: 10),
 
-  StockConfig(ticker: 'PHOR', name: 'ФосАгро', targetWeight: 12.5),
+  StockConfig(ticker: 'PHOR', name: 'ФосАгро', targetWeight: 5),
 
-  StockConfig(ticker: 'YDEX', name: 'Yandex', targetWeight: 12.5),
+  StockConfig(ticker: 'HEAD', name: 'Хэдхантер', targetWeight: 7),
+  StockConfig(ticker: 'YDEX', name: 'Yandex', targetWeight: 12),
 ];

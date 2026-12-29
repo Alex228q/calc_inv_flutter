@@ -16,26 +16,43 @@ class StockConfig {
 }
 
 const List<StockConfig> stockCatalog = [
-  StockConfig(ticker: 'X5', name: 'Икс 5', targetWeight: 7),
-  StockConfig(ticker: 'LKOH', name: 'Лукойл', targetWeight: 8),
+  StockConfig(ticker: 'X5', name: 'Икс 5', targetWeight: 6.25),
+  StockConfig(ticker: 'LKOH', name: 'Лукойл', targetWeight: 6.25),
 
-  StockConfig(ticker: 'MDMG', name: 'Мать и дитя', targetWeight: 7),
-  StockConfig(ticker: 'MOEX', name: 'Мосбиржа', lotSize: 10, targetWeight: 7),
+  StockConfig(ticker: 'MDMG', name: 'Мать и дитя', targetWeight: 6.25),
+  StockConfig(
+    ticker: 'MOEX',
+    name: 'Мосбиржа',
+    lotSize: 10,
+    targetWeight: 6.25,
+  ),
 
-  StockConfig(ticker: 'NVTK', name: 'Новатэк', targetWeight: 7),
+  StockConfig(ticker: 'NVTK', name: 'Новатэк', targetWeight: 6.25),
+  StockConfig(
+    ticker: 'GMKN',
+    name: 'Норникель',
+    lotSize: 10,
+    targetWeight: 6.25,
+  ),
 
-  StockConfig(ticker: 'OZON', name: 'OZON', targetWeight: 7),
+  StockConfig(ticker: 'OZON', name: 'OZON', targetWeight: 6.25),
 
-  StockConfig(ticker: 'PLZL', name: 'Полюс', targetWeight: 7),
-  StockConfig(ticker: 'LSNGP', name: 'Ленэнерго', lotSize: 10, targetWeight: 7),
+  StockConfig(ticker: 'PLZL', name: 'Полюс', targetWeight: 6.25),
+  StockConfig(
+    ticker: 'LSNGP',
+    name: 'Ленэнерго',
+    lotSize: 10,
+    targetWeight: 6.25,
+  ),
 
-  StockConfig(ticker: 'SBERP', name: 'Сбербанк', targetWeight: 8),
+  StockConfig(ticker: 'SBERP', name: 'Сбербанк', targetWeight: 6.25),
+  StockConfig(ticker: 'CHMF', name: 'Северсталь', targetWeight: 6.25),
 
-  StockConfig(ticker: 'T', name: 'Т-Технологии', targetWeight: 7),
-  StockConfig(ticker: 'TATNP', name: 'Татнефть', targetWeight: 7),
+  StockConfig(ticker: 'T', name: 'Т-Технологии', targetWeight: 6.25),
+  StockConfig(ticker: 'TATNP', name: 'Татнефть', targetWeight: 6.25),
 
-  StockConfig(ticker: 'PHOR', name: 'ФосАгро', targetWeight: 7),
+  StockConfig(ticker: 'PHOR', name: 'ФосАгро', targetWeight: 6.25),
 
-  StockConfig(ticker: 'HEAD', name: 'Хэдхантер', targetWeight: 7),
-  StockConfig(ticker: 'YDEX', name: 'Yandex', targetWeight: 7),
+  StockConfig(ticker: 'HEAD', name: 'Хэдхантер', targetWeight: 6.25),
+  StockConfig(ticker: 'YDEX', name: 'Yandex', targetWeight: 6.25),
 ];

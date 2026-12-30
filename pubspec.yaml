@@ -28,13 +28,13 @@ flutter:
 
     - assets/icons/PLZL.png
     - assets/icons/SBERP.png
-  
+
     - assets/icons/TATNP.png
     - assets/icons/PHOR.png
     - assets/icons/YDEX.png
-  
+
     - assets/icons/T.png
-   
+
     - assets/icons/LKOH.png
 
     - assets/icons/BSPB.png
@@ -54,9 +54,7 @@ flutter:
     - assets/icons/RAGR.png
     - assets/icons/FLOT.png
 
-
     - assets/certs/actalis.pem
-   
 
 msix_config:
   display_name: Calc App
